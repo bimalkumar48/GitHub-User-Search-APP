@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="../Functionality/Home.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <link rel="stylesheet" href="../Style/Home.css" />
+  </head>
+  <body>
+    <div class="main">
+      <div id="clock"></div>
+      <button
+        id="themeToggle"
+        style="margin-bottom: 20px; padding: 8px 15px; cursor: pointer"
+      >
+        Theme
+      </button>
+      <div class="api-div">
+        <form action="">
+          <input
+            type="text"
+            placeholder="Git User"
+            id="userId"
+            value=""
+            required
+          />
+          <button id="btn">GO</button>
+        </form>
+      </div>
+      <br />
+      <div id="res"></div>
+    </div>
+  </body>
+</html>
